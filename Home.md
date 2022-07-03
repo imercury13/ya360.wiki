@@ -15,7 +15,7 @@ positional arguments:
 
                         sub-command help
 
-    whois               Кто это?
+[whois](https://github.com/imercury13/ya360/wiki/whois#ya360-whois)               Кто это? 
 
     user                Пользователь
 
